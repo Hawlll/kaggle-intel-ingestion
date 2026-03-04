@@ -1,0 +1,6 @@
+.terraform/
+*.tfstate
+kaggle.json
+.env
+__pycache__/
+*.zip
